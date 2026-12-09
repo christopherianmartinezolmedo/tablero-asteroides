@@ -2,7 +2,7 @@
 
 Tablero en **Streamlit** que consume la API **NASA NeoWs** (Near Earth Object Web Service) y muestra los asteroides que se acercan a la Tierra en un rango de fechas.
 
-**App publicada:** _(liga .streamlit.app)_
+**App publicada:** https://tablero-asteroides-christopher.streamlit.app
 
 Herramientas de Visualización · IDIA224 · Unidad III · Universidad Politécnica de Querétaro
 
