@@ -249,7 +249,8 @@ c3, c4 = st.columns(2)
 
 # 3. Relación: ¿los más grandes son más rápidos?
 with c3:
-    rho = df["diametro"].corr(df["velocidad"], method="spearman")
+    # Spearman = Pearson sobre los rangos (así no hace falta instalar scipy)
+    rho = df["diametro"].rank().corr(df["velocidad"].rank())
     fuerza = ("casi no tiene relación" if abs(rho) < 0.2 else
               "tiene una relación débil" if abs(rho) < 0.4 else
               "tiene una relación moderada" if abs(rho) < 0.6 else "tiene una relación fuerte")
